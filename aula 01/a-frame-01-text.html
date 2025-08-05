@@ -4,7 +4,7 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
-        <title>A-frame 01</title>
+        <title>A-frame 01 - Inserindo Texto</title>
     </head>
     <body>
         <a-scene>
@@ -13,20 +13,20 @@
                 position="3 1.1 -4.9"
                 color="green"
             ></a-text>
+            <a-entity position="-1 1.1 -1.9">
+                <a-plane
+                    width="2"
+                    height="0.5"
+                    color="black"
+                    opacity="0.5"
+                ></a-plane>
+                <a-text
+                    value="Hello, world!"
+                    color="green"
+                    align="center"
+                    position="0 0 0.01"
+                ></a-text>
+            </a-entity>
         </a-scene>
-        <a-entity position="-1 1.1 -1.9">
-            <a-plane
-                width="2"
-                height="0.5"
-                color="black"
-                opacity="0.5"
-            ></a-plane>
-            <a-text
-                value="Hello, world!"
-                color="green"
-                align="center"
-                position="0 0 0.01"
-            ></a-text>
-        </a-entity>
     </body>
 </html>
