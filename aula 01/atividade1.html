@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Atividade 01</title>
+        <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+    </head>
+    <body>
+        <a-scene
+            keyboard-shortcuts=""
+            screenshot=""
+            xr-mode-ui=""
+            device-orientation-permission-ui=""
+        >
+            <a-assets>
+                <img
+                    id="castanhal1"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRc-I7slboDb12SW3tbLh9140taLZLVGPwQw&amp;s"
+                    crossorigin="anonymous"
+            /></a-assets>
+            <a-text
+                value="CASTANHAL-PA"
+                position="-1.23 5.71 -7.14"
+                color="black"
+                text="transparent: false; width: 7.95"
+            ></a-text>
+            <a-image
+                src="#castanhal1"
+                position="0 2.7 -7.14"
+                width="7"
+                height="5"
+            ></a-image>
+            <a-box
+                position="-1.81305 0.507 -2.507"
+                rotation="0 45 0"
+                color="red"
+                material="color: #69d100"
+            ></a-box
+            ><a-box
+                position="1.61217 0.507 -5.12095"
+                rotation="0 45 0"
+                color="red"
+            ></a-box
+            ><a-box
+                position="-1.72439 0.507 -5.10789"
+                rotation="0 45 0"
+                color="red"
+                material="color: #5501bc"
+            ></a-box
+            ><a-box
+                position="-0.11412 0.25866 -3.90243"
+                rotation="0 45 0"
+                color="red"
+                material="color: #8d05a8"
+                geometry="primitive: cylinder; height: 0.86; radius: 0.63"
+            ></a-box>
+            <a-box
+                position="1.5789 0.50418 -2.52721"
+                rotation="0 45 0"
+                color="red"
+                material="color: yellow"
+            ></a-box>
+            <a-plane
+                position="0 0 -4"
+                rotation="-90 0 0"
+                width="4"
+                height="4"
+                color="#7BC8A4"
+                material="color: #ffffff"
+                scale="1.49 1.49 1"
+            >
+            </a-plane>
+            <a-sky color="#ECECEC" material="color: #3e0bf4"></a-sky>
+        </a-scene>
+    </body>
+</html>
