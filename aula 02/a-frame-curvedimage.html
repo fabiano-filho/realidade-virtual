@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+        <title>Adicionando uma Câmera no Projeto</title>
+    </head>
+    <body>
+        <a-scene>
+            <a-assets>
+                <img
+                    id="castanhal1"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRc-I7slboDb12SW3tbLh9140taLZLVGPwQw&amp;s"
+                    crossorigin="anonymous" /><img
+                    id="castanhal2"
+                    src="https://cdn.americachip.com/wp-content/uploads/2020/04/o-que-fazer-em-nova-york.jpg?strip=all&amp;lossy=1&amp;quality=92&amp;webp=92&amp;resize=1020%2C608&amp;ssl=1"
+                    crossorigin="anonymous"
+            /></a-assets>
+            <a-text
+                value="CASTANHAL-PA"
+                position="-0.78 2.68 -4"
+                color="black"
+            ></a-text>
+            <a-image
+                src="#castanhal1"
+                position="0 1.6 -4"
+                width="4"
+                height="5"
+            ></a-image>
+            <a-curvedimage
+                src="#castanhal2"
+                position="0 1.6 4"
+                width="4"
+                height="5"
+                radius="10"
+                theta-length="80"
+            ></a-curvedimage>
+            <a-camera
+                position="0 1.6 0"
+                rotation="-33.68991835369242 35.294200180058795 0"
+            ></a-camera>
+        </a-scene>
+    </body>
+</html>

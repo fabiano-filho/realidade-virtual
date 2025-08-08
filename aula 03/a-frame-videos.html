@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+        <script src="https://unpkg.com/aframe-environment-component@1.5.x/dist/aframe-environment-component.min.js"></script>
+        <title>Inserindo Vídeo</title>
+    </head>
+    <body>
+        <a-scene>
+            <a-entity
+                environment="lightPosition: 1 5 -2; groundColor: #445"
+            ></a-entity>
+            <a-entity
+                environment="preset: egypt; groundColor: #445; grid: cross"
+            ></a-entity>
+            <a-assets>
+                <video
+                    id="video"
+                    src="Rock lee vs Gaara - Linkin park.mp4"
+                    autoplay
+                    loop="true"
+                ></video>
+            </a-assets>
+            <a-video src="#video" width="4" height="2" position="0 2 -4"
+            rotation="-10 0 0"
+        </a-scene>
+    </body>
+</html>

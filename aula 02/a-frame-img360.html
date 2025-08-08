@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+        <title>Carregando imagem 360</title>
+    </head>
+    <body>
+        <a-scene>
+            <a-assets>
+                <img
+                    id="360"
+                    src="https://reaisevirtuais.com/wp-content/uploads/2020/10/render-360_1.jpg"
+                />
+            </a-assets>
+            <a-sky src="#360"></a-sky>
+            <a-camera position="0 1.6 0"></a-camera>
+        </a-scene>
+    </body>
+</html>

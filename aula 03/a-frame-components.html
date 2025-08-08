@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+        <script src="https://unpkg.com/aframe-environment-component@1.5.x/dist/aframe-environment-component.min.js"></script>
+        <title>Componentes</title>
+    </head>
+    <body>
+        <a-scene>
+            <a-entity
+                environment="lightPosition: 1 5 -2; groundColor: #445"
+            ></a-entity>
+            <a-entity
+                environment="preset: egypt; groundColor: #445; grid: cross"
+            ></a-entity>
+        </a-scene>
+    </body>
+</html>

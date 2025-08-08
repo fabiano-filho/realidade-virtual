@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+        <script src="https://unpkg.com/aframe-environment-component@1.5.x/dist/aframe-environment-component.min.js"></script>
+        <title>Atividade 02 - Exposição de Artes</title>
+    </head>
+    <body>
+        <a-scene>
+            <a-assets>
+                <img id="img1" src="img1.webp" crossorigin="anonymous" />
+                <img id="img2" src="img2.webp" crossorigin="anonymous" />
+                <img id="img3" src="img3.webp" crossorigin="anonymous"
+            /></a-assets>
+            <a-entity
+                environment="lightPosition: 1 5 -2; groundColor: #445"
+            ></a-entity>
+            <a-entity
+                environment="preset: egypt; groundColor: #445; grid: cross"
+            ></a-entity>
+
+            <!-- Chão do piso -->
+            <a-plane
+                position="0 0.02 -3.96"
+                rotation="-90 0 0"
+                width="4"
+                height="4"
+                color="#7BC8A4"
+                material="color: #314949"
+            ></a-plane>
+
+            <!-- Paredes -->
+            <a-plane
+                geometry="height: 1.98; width: 4"
+                position="0 1 -1.95"
+                material="color: #ffffff; side: double"
+            ></a-plane>
+
+            <a-plane
+                geometry="height: 1.98; width: 4"
+                position="0.01 1 -5.97"
+                material="color: #ffffff; side: double"
+            ></a-plane>
+
+            <a-plane
+                geometry="height: 1.98; width: 4"
+                position="-1.97 1.00817 -3.96376"
+                rotation="0 90 0"
+                material="color: #ffffff; side: double"
+            ></a-plane>
+
+            <a-plane
+                geometry="height: 1.98; width: 4"
+                position="2 1.64817 -3.96376"
+                rotation="0 90 0"
+                scale="1 0.3648 1"
+                material="color: #ffffff; side: double"
+            ></a-plane>
+
+            <a-plane
+                geometry="height: 1.98; width: 1.5"
+                position="2 1.008 -2.71055"
+                rotation="0 90 0"
+                material="color: #ffffff; side: double"
+            ></a-plane>
+
+            <a-plane
+                geometry="height: 1.98; width: 1.5"
+                position="2 1.008 -5.22055"
+                rotation="0 90 0"
+                material="color: #ffffff; side: double"
+            ></a-plane>
+
+            <!-- Teto -->
+            <a-plane
+                position="0.02 2 -3.95"
+                rotation="90 0 0"
+                width="4"
+                height="4"
+                material="color: #726f03; side: double"
+            ></a-plane>
+
+            <a-camera
+                postion="0.33 0.66 -3.95"
+                rotation="1.8334649444186333 90.29814851261779 0"
+                position="1.49 0.95 -4.04"
+            ></a-camera>
+            <a-image
+                src="#img1"
+                position="0.09 1.09 -5.87"
+                width="4"
+                height="5"
+                geometry="height: 1.14; width: 1.93"
+            ></a-image>
+            <a-image
+                src="#img2"
+                position="0.07 1.09 -2.05"
+                width="4"
+                height="5"
+                material="src: #img3"
+                geometry="height: 1.14; width: 1.93"
+            ></a-image>
+            <a-image
+                src="#img3"
+                position="-1.96 1.09 -3.97"
+                width="4"
+                height="5"
+                material="src: #img2"
+                geometry="height: 1.14; width: 1.93"
+                rotation="0 -90 0"
+            ></a-image>
+        </a-scene>
+    </body>
+</html>

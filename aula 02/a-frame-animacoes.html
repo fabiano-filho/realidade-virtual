@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+        <title>Animação</title>
+    </head>
+    <body>
+        <a-scene>
+            <!-- Animação de entrada -->
+            <a-circle
+                position="0 1 -4"
+                color="black"
+                scale="0 0 0"
+                animation="property: scale; to: 1 1 1; dur:1000; easing: easeOutBack;delay:500"
+            ></a-circle>
+            <!-- Animação de mudança de cor -->
+            <a-box
+                position="0 1 -5"
+                color="#FF0000"
+                animation="property:color;dir:alternative;dur:1000;loop:true;to:#00FF00"
+            ></a-box>
+
+            <!-- Animação de movimento periódico -->
+            <a-box
+                postion="0 1 -5"
+                color="#8A2BE2"
+                animation="property:position;dir:alternate;dur:2000;loop:true;to:3 1 -5"
+            ></a-box>
+
+            <!-- Animação de movimento de rotação com objeto com textura -->~
+            <a-entity
+                rotation="~0 0 0"
+                animation="~property:rotation; to:0 360 0;loop:true;dur:10000"
+            >
+                <a-sphere src="caminho para a textura" radius=""></a-sphere>
+            </a-entity>
+        </a-scene>
+    </body>
+</html>
